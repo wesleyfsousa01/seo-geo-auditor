@@ -1,0 +1,13 @@
+{
+  "url": "https://exemplo.com",
+  "productionOrigin": null,
+  "maxPages": 100,
+  "maxRender": 40,
+  "privatePaths": [
+    "/admin"
+  ],
+  "exclude": [
+    "/tags/*"
+  ],
+  "aiTraining": "ignore"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "seo-geo-tools",
+  "description": "Ferramentas de SEO e GEO",
+  "owner": {
+    "name": "Wesley Ferreira de Sousa"
+  },
+  "plugins": [
+    {
+      "name": "seo-geo-auditor",
+      "source": "./",
+      "description": "Auditor determinístico de SEO e GEO para qualquer site: mede, explica, prioriza, acompanha a implementação e gera relatórios em Markdown e PDF."
+    }
+  ]
+}

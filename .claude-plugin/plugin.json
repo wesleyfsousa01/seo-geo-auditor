@@ -1,0 +1,26 @@
+{
+  "name": "seo-geo-auditor",
+  "displayName": "SEO/GEO Auditor",
+  "version": "0.2.0",
+  "description": "Auditor determinístico de SEO e GEO para qualquer site: mede, explica, prioriza, acompanha a implementação e gera relatórios em Markdown e PDF.",
+  "author": {
+    "name": "Wesley Ferreira de Sousa"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "seo",
+    "geo",
+    "auditoria",
+    "ai-search",
+    "structured-data",
+    "llm"
+  ],
+  "homepage": "https://github.com/wesleyfsousa01/seo-geo-auditor",
+  "repository": "https://github.com/wesleyfsousa01/seo-geo-auditor",
+  "agents": [
+    "./claude-agents/change-reviewer.md",
+    "./claude-agents/content-strategist.md",
+    "./claude-agents/geo-specialist.md",
+    "./claude-agents/technical-auditor.md"
+  ]
+}

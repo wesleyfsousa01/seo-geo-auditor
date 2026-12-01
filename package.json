@@ -1,0 +1,57 @@
+{
+  "name": "seo-geo-auditor",
+  "version": "0.2.0",
+  "description": "Auditor determinístico de SEO e GEO para qualquer site: CLI, servidor MCP, skills para agentes de IA e biblioteca Node.",
+  "keywords": [
+    "seo",
+    "geo",
+    "generative-engine-optimization",
+    "ai-search",
+    "audit",
+    "mcp",
+    "agent-skills",
+    "structured-data",
+    "cli"
+  ],
+  "homepage": "https://github.com/wesleyfsousa01/seo-geo-auditor#readme",
+  "bugs": {
+    "url": "https://github.com/wesleyfsousa01/seo-geo-auditor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wesleyfsousa01/seo-geo-auditor.git"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": {
+    "name": "Wesley Ferreira de Sousa",
+    "url": "https://github.com/wesleyfsousa01"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "seo-geo": "cli/seo-geo.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "cli",
+    "skills",
+    "claude-agents",
+    "docs",
+    ".claude-plugin",
+    "gemini-extension.json",
+    "seo-geo.config.example.json",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "doctor": "node cli/seo-geo.mjs doctor"
+  }
+}

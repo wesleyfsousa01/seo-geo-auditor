@@ -1,0 +1,10 @@
+node_modules/
+seo-geo-reports/
+seo-geo.config.json
+*.tgz
+*.log
+.env*
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json

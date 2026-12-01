@@ -1,0 +1,15 @@
+{
+  "name": "seo-geo-auditor",
+  "version": "0.2.0",
+  "description": "Auditor determinístico de SEO e GEO para qualquer site: mede, explica, prioriza, acompanha a implementação e gera relatórios em Markdown e PDF.",
+  "mcpServers": {
+    "seo-geo": {
+      "command": "node",
+      "args": [
+        "${extensionPath}${/}cli${/}seo-geo.mjs",
+        "mcp"
+      ],
+      "timeout": 1800000
+    }
+  }
+}
